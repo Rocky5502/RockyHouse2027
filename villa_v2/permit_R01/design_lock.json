@@ -1,0 +1,9 @@
+{
+  "revision": "R01",
+  "selection": "Owner-selected Villa Version 2 (architectural concept freeze)",
+  "status": "PRE-SUBMISSION / NOT APPROVED / NOT FOR CONSTRUCTION",
+  "site": {"municipality": "Kanchanrup", "ward": 8, "district": "Saptari", "province": "Madhesh", "country": "Nepal", "road_side": "north, owner-reported", "plot_width_m": 13, "plot_depth_m": 26, "assumed_road_width_m": 4, "boundary": "rectangular assumption; cadastral survey pending"},
+  "building": {"use": "single-family residential", "storeys_now": 2, "proposed_future_storey": "office; separate structural, planning and fire review and approval", "body_width_m": 9.6, "body_depth_m": 15, "position_x_m": 1.7, "position_y_m": 6, "floor_to_floor_m": 3.3, "upper_balcony_width_m": 5, "upper_balcony_projection_m": 1.8, "roof_parapet_concept_m": 0.9},
+  "program": {"ground_bedrooms": 3, "upper_bedrooms": 2, "bathrooms_per_floor": 2, "kitchens": 1, "lounges": 2, "puja": "north-east ground floor", "kitchen": "south-east ground floor", "parents": "south-west ground floor", "parking": "west front", "water": "north-east underground study; rear-west roof alternative only"},
+  "hold_points": ["Survey boundaries, ownership and road right-of-way", "Confirm current municipal setbacks, FAR, height, balcony/eaves projection and access", "Licensed structural and seismic design including future office loading", "Plumbing, drainage, sanitation, electrical, accessibility and life-safety design", "Obtain required municipal approval before building"]
+}
